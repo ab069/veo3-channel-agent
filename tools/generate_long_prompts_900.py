@@ -2,6 +2,8 @@
 """Generate channels/cinematic/prompts-long-videos.md — 900 landscape prompts."""
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "channels" / "cinematic" / "prompts-long-videos.md"
 
